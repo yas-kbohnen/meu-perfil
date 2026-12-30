@@ -17,5 +17,5 @@ Em desenvolvimento. Novas melhorias visuais e funcionalidades podem ser adiciona
 ### PREVIEW
 <img src="./assets/exemplo-projeto.png" /> 
 
-### VIZUALIZAÇÃO ONLINE
+### VISUALIZAÇÃO ONLINE
 Meu Perfil | https://yas-kbohnen.github.io/meu-perfil/
