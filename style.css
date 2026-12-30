@@ -66,6 +66,11 @@ body * {
   margin-top: 8px;
 }
 
+#profile .cargo {
+  font-weight: 400;
+  margin-top: 0;
+}
+
 /* switch */
 #switch {
   position: relative;
